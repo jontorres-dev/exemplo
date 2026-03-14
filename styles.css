@@ -1,0 +1,105 @@
+* {
+    margin: 0px;
+    padding: 0px;
+
+}
+
+body {
+    background-color: hsla(34, 57%, 70%, 0.8);
+    font-family:'Segoe UI', Tahoma, Verdana, sans-serif, 'Gill Sans Mt';
+
+
+}
+
+
+header h2{
+    letter-spacing: 3px;
+    color: darkslategray;
+    margin: 50px 0 50px 80px;
+    font-size: 78px;
+    font-weight: bold;
+    text-align: left;
+    -webkit-text-stroke: 0.7px;
+    -webkit-text-stroke-color: rgba(200, 206, 239, 0.97);
+
+    text-decoration: underline wavy;
+    text-align: left;
+    text-shadow: 1px 1px 2px rgb(70, 38, 103);
+    color: hsla(160, 100%, 75%, 0.3); 
+
+}
+
+label {
+    margin-top: 160px;
+    margin-left: 75px;
+    background-color: blanchedalmond;
+    color: rgba(2, 89, 4, 0.9); 
+    border: 8px groove;
+    border-color: #14ffad;
+    padding: 20px;
+    font-size: 25px;
+    text-align: center;
+    text-decoration-thickness: 1.12;
+    
+}
+
+input {
+   font-size: 29px;
+   margin-left: 25px;
+   width: 160px;
+   height: 65px;
+   text-align: center;
+   border: 2px;
+   border-radius: 25%;
+
+}
+
+button {
+    color: rgb(16, 82, 104); 
+    background-color: lightgoldenrodyellow;
+    margin-left: 580px;
+    margin-top: 75px;
+    font-size: 40px;
+    padding: 15px 32px; 
+    border: 3px solid;
+    border-radius: 30%;
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.25);
+    text-align: center;
+    transition: all 0.45s ease;          
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #fffacd;           
+    color: rgb(8, 50, 65);               
+    transform: translateY(-6px) scale(1.19); 
+    border-color: hsla(16, 100%, 55%, 1);    
+    box-shadow: 0 15px 30px rgba(255, 215, 0, 0.4);
+}
+p{
+    margin-top: 40px;
+}
+
+p#seuIMC {
+    color: rgb(169, 49, 6);
+
+    font-family: Georgia, Times, 'Times New Roman', serif;
+    font-size: 66px;
+
+    text-align: center;
+    font-style: italic;
+   
+
+
+}
+
+p#seuIMC:hover {
+    color: #ff6347;
+    text-shadow: 
+    0 0 10px #ff4500,
+    0 0 20px #ff4500,
+    0 0 30px #ccff00,
+    0 0 40px #14ffad,
+    1px 1px 5px rgba(18, 100, 0, 0.9);
+    transform: scale(1.45);
+}
